@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="在庫管理" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <!-- PCブラウザのタブ・Android用 -->
+    <link rel="icon" type="image/png" href="inventory.png">
+    <!-- iPhone / iPadのホーム画面用 -->
+    <link rel="apple-touch-icon" href="inventory.png">
+    <link rel="manifest" href="manifest.json">
+    <title>在庫管理</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        height: 100%;
+        overflow: hidden;
+      }
+      iframe {
+        width: 100%;
+        /* 警告バーの高さ分（目安：40px）だけ上にずらして隠す */
+        height: calc(100% + 0px);
+        margin-top: 0px;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbzPbrI2xfmhxNRUcbc-uIyur2rXGevA-ecFtvdVhYVjyOEtgI-UYwKeQQqKmK_-/exec"
+    ></iframe>
+  </body>
+</html>
